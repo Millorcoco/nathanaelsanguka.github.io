@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio en informatique de gestion</title>
+<meta name="claude:search" content="Portfolio d’un licencié en informatique de gestion : profil, compétences en systèmes d’information, réseaux et analyse de données, projets, formation et contact. Une page sobre inspirée des schémas de modélisation.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fff;--card:#f4f6f9;--ink:#132238;--soft:#48566b;--line:#d9dee7;--acc:#175a8c;--head:#132f4c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1722;--card:#172232;--ink:#e9eef5;--soft:#aebaca;--line:#2c3a4f;--acc:#7fbbea;--head:#1b3350;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1722;--card:#172232;--ink:#e9eef5;--soft:#aebaca;--line:#2c3a4f;--acc:#7fbbea;--head:#1b3350;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.08rem/1.65 "Source Sans 3",system-ui,sans-serif}
+header{background:var(--head);color:#fff;padding:4rem 1.25rem}
+header>div,main{max-width:56rem;margin:auto}
+h1{font-size:clamp(2.2rem,6vw,3.5rem);line-height:1.1;margin:0 0 .8rem}
+header p{color:#dce6f2;max-width:60ch;margin:0 0 1.5rem}
+a.btn{display:inline-block;background:#fff;color:#132f4c;padding:.6rem 1.3rem;border-radius:4px;text-decoration:none;font-weight:700}
+main{padding:1rem 1.25rem 4rem}
+h2{font-size:1.6rem;color:var(--acc);margin:3rem 0 1.2rem;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{margin:0 0 .5rem;font-size:1.2rem;line-height:1.3}
+p,ul{color:var(--soft)}
+ul{margin:.3rem 0 1rem;padding-left:1.2rem}
+strong{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.e{background:var(--card);border-top:3px solid var(--acc);border-radius:4px;padding:1.2rem 1.4rem}
+.e ul{margin-bottom:0}
+.p{margin-bottom:1.5rem}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Nathanael Sanguka</h1>
+<p>Licencié en informatique de gestion, option conception des systèmes d’information, formé aux réseaux informatiques et à l’analyse de données. Je relie les besoins d’une organisation à des solutions fiables.</p>
+<a class="btn" href="#contact">Me contacter</a>
+</div></header>
+<main>
+
+<h2>Compétences</h2>
+<div class="grid">
+<div class="e"><h3>Systèmes d’information</h3><ul><li>Analyse des besoins</li><li>Modélisation (Merise, UML)</li><li>Conception de bases de données</li></ul></div>
+<div class="e"><h3>Réseaux</h3><ul><li>Configuration d’un réseau local</li><li>Adressage IP</li><li>Dépannage et maintenance</li></ul></div>
+<div class="e"><h3>Analyse de données</h3><ul><li>Nettoyage des données</li><li>Requêtes SQL</li><li>Tableaux de bord</li></ul></div>
+</div>
+
+<h2>Projets</h2>
+<article class="e p">
+<h3>Base de données distribuée pour l’ISG Kinshasa</h3>
+<p><strong>Problème.</strong> La gestion académique et financière est répartie entre plusieurs campus et sections : dépendance à un serveur unique, lenteurs, doublons de matricules et consolidations manuelles.</p>
+<p><strong>Solution.</strong></p>
+<ul><li>Fragmentation horizontale : chaque campus traite ses propres opérations.</li><li>Réplication des données communes (cours, tarifs, utilisateurs).</li><li>Synchronisation immédiate des opérations critiques, différée pour les statistiques.</li></ul>
+<p><strong>Outils envisagés.</strong> PostgreSQL ou MariaDB Galera, VPN IPsec ou WireGuard, RabbitMQ, Zabbix.</p>
+<p><strong>Objectifs.</strong> Autonomie des campus en cas de coupure, rapidité au guichet et données unifiées pour la direction.</p>
+</article>
+<article class="e p">
+<h3>Réseau local (LAN) pour Savant Center, Kinshasa</h3>
+<p><strong>Besoin.</strong> Centraliser l’accès aux ressources, sécuriser les échanges et relier bureaux, salles de formation, administration et espace invités.</p>
+<p><strong>Architecture proposée.</strong></p>
+<ul><li>Topologie en étoile hiérarchique avec segmentation par VLAN.</li><li>Routage inter-VLAN (liaison trunk 802.1Q ou commutateur de niveau 3).</li><li>Routeur pare-feu avec NAT, filtrage et VPN.</li><li>Wi-Fi avec réseaux séparés, câblage Cat6, baie de brassage et onduleur.</li></ul>
+</article>
+
+<h2>Formation</h2>
+<p><strong>Licence en informatique de gestion</strong>, conception des systèmes d’information. Institut Supérieur de Statistique de Kinshasa.<br>
+<strong>Formation en réseaux informatiques.</strong><br>
+<strong>Formation en analyse de données.</strong></p>
+
+<h2 id="contact">Contact</h2>
+<p>E-mail : <a href="mailto:nathanaelsanguka33@gmail.com" style="color:var(--acc)">nathanaelsanguka33@gmail.com</a><br>Téléphone : <a href="tel:+243856102225" style="color:var(--acc)">+243 85 610 22 25</a><br>LinkedIn : Nathanael Sanguka</p>
+</main>
+</body>
+</html>
